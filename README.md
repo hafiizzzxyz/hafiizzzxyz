@@ -1,247 +1,151 @@
+# Hi, I'm Hafiz 👋
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Hafiz&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%7C%20Agentic%20AI%20%7C%20Cybersecurity&descSize=20&descAlignY=58" width="100%" alt="Header" />
+  **Software Engineer | Specialise in Agentic AI and Software Development | Cybersecurity Enthusiast**
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Backend+logic+%26+scalable+system+design;Secure+coding+%26+ethical+hacking;Agentic+AI+%26+software+development;Code+%E2%80%A2+Secure+%E2%80%A2+Build" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=mohammadhafiizzz&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hafiz-mohan-447590255)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadhafiizzzz@gmail.com)
+  ![Profile Views](https://komarev.com/ghpvc/?username=mohammadhafiizzz&color=blueviolet&style=flat-square)
 
 </div>
 
----
+## 🧑‍💻 About Me
 
-## 👋 About Me
+Honours Computer Science graduate (Software Engineering) from **Universiti Malaysia Sabah (UMS)**, with a strong focus on **complex backend logic and scalable system design**.
 
-Honours Computer Science graduate (Software Engineering) from **Universiti Malaysia Sabah (UMS)**, focused on **complex backend logic and scalable system design**.
+I have a proven track record of delivering real-world technical solutions. I have solid knowledge of Object-Oriented Programming (OOP) and modern MVC frameworks, with a deep understanding of architecting high-performance applications. I'm a high-agility learner, adept at rapidly mastering new tech stacks and managing full-cycle project deployments.
 
-I deliver real-world technical solutions, with solid knowledge of Object-Oriented Programming (OOP) and modern MVC frameworks. I learn fast, pick up new tech stacks quickly, and manage full-cycle project deployments.
-
-<table>
-  <tr>
-    <td>🔭 <b>Working on</b></td>
-    <td>MyCareX: secure health data interoperability</td>
-  </tr>
-  <tr>
-    <td>🔐 <b>Focus</b></td>
-    <td>Backend logic, scalable system design, secure coding, cybersecurity</td>
-  </tr>
-  <tr>
-    <td>🤝 <b>Leadership</b></td>
-    <td>Experienced Team Leader for full-stack development teams</td>
-  </tr>
-  <tr>
-    <td>🌱 <b>Learning</b></td>
-    <td>Ethical hacking, penetration testing, design patterns, advanced web dev</td>
-  </tr>
-</table>
-
----
+- 🔭 **Working on:** MyCareX — secure health data interoperability
+- 🔐 **Focus:** Backend logic, scalable system design, secure coding, and cybersecurity
+- 🤝 **Leadership:** Experienced Team for full-stack development teams
 
 ## 🛠️ Tech Stack
 
 **Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,c,cpp,java,cs,py,kotlin,js,ts&perline=9" alt="Languages" />
-</p>
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 **Frameworks & Web**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=laravel,vue,react,nextjs,tailwind&perline=9" alt="Frameworks" />
-</p>
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![React](https://img.shields.io/badge/-React_TypeScript-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 **Databases**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,prisma&perline=9" alt="Databases" />
-</p>
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 **Tools & Platforms**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,azure,unity,linux&perline=9" alt="Tools" />
-</p>
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/-Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Unity](https://img.shields.io/badge/-Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 **Hardware & IoT**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=raspberrypi,arduino&perline=9" alt="Hardware" />
-</p>
+![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi&logoColor=white)
+![Arduino](https://img.shields.io/badge/-GPIO_Programming-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 **Cybersecurity**
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
-
----
+![Kali Linux](https://img.shields.io/badge/-Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Metasploit](https://img.shields.io/badge/-Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 
 ## 🚀 Featured Projects
 
-### 🟢 Active
+### Active
 
-<table>
-  <tr>
-    <td>
-      <h4>🩺 MyCareX: Patient Medical Record Management System</h4>
-      <i>Final Year Project</i><br/><br/>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <br/><br/>
-      <ul>
-        <li>Web-based Patient Medical Record (PMR) system tackling data interoperability in the Malaysian healthcare ecosystem.</li>
-        <li>Secure portal where patients retrieve and manage their own records, reducing redundant medical tests.</li>
-        <li>Role-Based Access Control (RBAC) to protect sensitive patient data.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+#### 🩺 MyCareX — Patient Medical Record Management System
+*Final Year Project | Web Application (Laravel, Tailwind CSS, MySQL)*
+- Developing a web-based Patient Medical Record (PMR) system to solve data interoperability issues in the Malaysian healthcare ecosystem.
+- Engineered a secure portal allowing patients to retrieve and manage their own medical records, reducing redundancy in medical testing.
+- Implemented Role-Based Access Control (RBAC) to ensure data privacy and security for sensitive patient information.
 
-### 📦 Past Projects
+### Past Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🏭 Azam Jaya Assets Micro-Management System</h4>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flespi-222?style=flat-square" />
-      <ul>
-        <li>Real-time company asset tracking using specialised hardware.</li>
-        <li>Full development process: database design, backend logic, UI.</li>
-        <li>Bug fixes and new data tables for asset management.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏨 Ayuhouz Hotel Management System</h4>
-      <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" />
-      <img src="https://img.shields.io/badge/Quasar-1976D2?style=flat-square&logo=quasar&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" />
-      <ul>
-        <li>Mobile and web app for customers and staff to manage hotel services.</li>
-        <li>Fixed visual issues and kept the UI consistent across screens.</li>
-        <li>Built new features for client business requirements.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⚖️ Sabah Law Society Website</h4>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Winter_CMS-2E3A5C?style=flat-square" />
-      <ul>
-        <li>Built a brand-new website from scratch based on the old system's requirements.</li>
-        <li>Integrated new tools for complex forms and data collection.</li>
-        <li>Resolved design inconsistencies for a clean, professional look.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏝️ Tun Mustapha Marine Park Booking System</h4>
-      <i>Team Leader & Full Stack Developer</i><br/>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      <ul>
-        <li>Tourism booking platform: boats, islands, packages, ratings, services.</li>
-        <li>Led the team building a centralised system for 5 islands.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🛒 K' Supermarket POS System</h4>
-      <i>Team Leader & Main Programmer</i><br/>
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-      <ul>
-        <li>Native Android app to streamline supermarket checkout.</li>
-        <li>Core logic for sales totals, payments, and digital receipts.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔒 IoT SmartLock System</h4>
-      <i>Main Programmer & IoT Developer</i><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=raspberry-pi&logoColor=white" />
-      <ul>
-        <li>Smart door lock using real-time face recognition.</li>
-        <li>Real-time image processing to authenticate users and trigger the lock.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>🎮 Monster World AR Application</h4>
-      <i>Feature Developer (AR Texturing)</i><br/>
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" />
-      <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vuforia-00A1E0?style=flat-square" />
-      <ul>
-        <li>Interactive AR app: scanned 2D hand-coloured drawings become 3D models in real time.</li>
-        <li>Vuforia image targets bridge the physical and digital worlds for educational gamification.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+#### 🏭 Azam Jaya Assets Micro-Management System
+*Web Application (TypeScript, PostgreSQL, Flespi, Next.js)*
+- Built a system to track the movement of company assets in real-time using specialised hardware.
+- Handled the full development process such as database design, backend logic, and UI.
+- Improved the system by fixing bugs and creating new data tables to store and manage asset information.
 
----
+#### 🏨 Ayuhouz Hotel Management System
+*Mobile & Web Application (Vue.js, JavaScript, Python, Odoo, Quasar)*
+- Worked on a mobile and web application used by both customers and staff to manage hotel services.
+- Improved app design by fixing visual issues and ensuring UI consistency across all screens.
+- Developed new features to meet client business requirements.
 
-## 🏆 Achievements
+#### ⚖️ Sabah Law Society Website
+*Web Application (PHP, HTML5, CSS, JavaScript, Winter-CMS)*
+- Developed a brand-new website from scratch based on the previous system's requirements.
+- Researched and integrated new tools to help manage complex forms and data collection.
+- Fixed various design inconsistencies for a clean, professional look.
 
-| Year | Achievement | Organiser |
-|:----:|-------------|-----------|
-| 2025 | 🏅 **Team Leader**, NextG GodamLah 2.0 (MyKad Hackathon) | Kolaxus & NextG |
-| 2025 | 🏅 Participant, BorneoHackathon | UMS & MDEC |
-| 2023 | 🥉 **3rd Place**, CyberHunt Competition | UMS |
-| 2022 | 🏅 Participant, RoboNeo Capture The Flag (CTF) | Roboneo |
-| 2020 | 🏅 **Top 5** with Consolation Prize, National Coding Competition | Ministry of Education |
+#### 🏝️ Tun Mustapha Marine Park Booking Management System
+*Web Application (PHP, HTML, CSS, JavaScript) — Role: Team Leader & Full Stack Developer*
+- Developed a fully functional web application to handle tourism bookings (boats, islands, packages, ratings, services) for customers and admin.
+- Managed a development team to build a centralised tourism booking system for 5 islands within the Tun Mustapha Marine Park.
+
+#### 🛒 K' Supermarket Point of Sale (POS) System
+*Native Android Application (Kotlin) | Role: Team Leader & Main Programmer*
+- Developed a native Android app to streamline supermarket checkout processes.
+- Programmed core backend logic for calculating sales totals, processing payments, and generating digital receipts.
+
+#### 🔒 IoT SmartLock System
+*IoT (Python, Raspberry Pi) | Role: Main Programmer & IoT Developer*
+- Developed a SmartLock system using real-time face recognition for a smart door-locking mechanism.
+- Programmed real-time image processing scripts to authenticate users and trigger hardware locking.
+
+#### 🎮 Monster World AR Application
+*Mobile Application (C#, Unity, Vuforia Engine) | Role: Feature Developer (AR Texturing)*
+- Created an interactive AR application where 2D hand-colored drawings are scanned and rendered as 3D models in real-time.
+- Used Vuforia image target recognition to bridge physical and digital worlds for educational gamification.
+
+## 🏆 Activities & Involvement
+
+- 🏅 Team Leader, NextG GodamLah 2.0 (MyKad Hackathon) | Kolaxus & NextG, 2025
+- 🏅 Participant, BorneoHackathon | UMS & MDEC, 2025
+- 🏅 3rd Place, CyberHunt Competition | UMS, 2023
+- 🏅 Participant, RoboNeo Capture The Flag (CTF) | Roboneo, 2022
+- 🏅 Top 5 Place with Consolation Prize, National Coding Competition | Ministry of Education, 2020
 
 ## 📜 Certifications
 
-| Year | Certification | Issuer |
-|:----:|---------------|--------|
-| 2026 | Pre Security | TryHackMe |
-| 2026 | Certified Cybersecurity Professional | Axsel Management |
-| 2026 | Cisco Cybersecurity Essentials | Cisco Networking Academy |
-| 2023 | Cisco Network Fundamentals | Cisco Networking Academy |
+- Pre Security, 2026 | TryHackMe
+- Certified Cybersecurity Professional, 2026 | Axsel Management
+- Cisco Cybersecurity Essentials, 2026 | Cisco Networking Academy
+- Cisco Network Fundamentals, 2023 | Cisco Networking Academy
 
----
+## 🌱 Currently Learning
 
-## 📊 GitHub Stats
+- 🔒 **Cybersecurity** — Ethical hacking, penetration testing, secure coding
+- 🏗️ **Software Engineering** — Design patterns, architecture, best practices
+- 🌐 **Advanced Web Development** — Modern frameworks, scalability, optimization
 
-<div align="center">
+## 🌐 Let's Connect
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mohammadhafiizzz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadhafiizzz&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammadhafiizzz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
+[![](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hafiz-mohan-447590255)
+[![](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:mohammadhafiizzzz@gmail.com)
 
 ---
 
 <div align="center">
 
-### 🌐 Let's Connect
+  **💻 Code • 🔐 Secure • 🚀 Build**
 
-*Always open to discussing Software Development and Security Operations opportunities.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hafiz-mohan-447590255)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadhafiizzzz@gmail.com)
-
-**💻 Code • 🔐 Secure • 🚀 Build**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer" />
+  *Always open to discussing Software Development and Security Operations opportunities.*
 
 </div>
